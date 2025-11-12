@@ -1,0 +1,10 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1762869369
+draggable_label.gd::GDScript::4855681080831691360::1762838694::0::1::::<>Node2D<><>0<>0<><>::
+draggable_label.tscn::PackedScene::6414689390437504641::1762838694::0::1::::<><><>0<>0<><>::uid://cbgemf27dtmmq::::res://draggable_label.gd
+draggable_label_old.tscn::PackedScene::-1::1762837658::0::1::::<><><>0<>0<><>::
+drop_zone.gd::GDScript::7867299631130797985::1762837558::0::1::::<>Area2D<><>0<>0<><>::
+drop_zone.tscn::PackedScene::6989990719649716053::1762837290::0::1::::<><><>0<>0<><>::uid://dkc8jmqfyhpan::::res://drop_zone.gd
+main.gd::GDScript::568921897046516536::1762818544::0::1::::<>Control<><>0<>0<><>::
+main.tscn::PackedScene::68647972400974146::1762838096::0::1::::<><><>0<>0<><>::uid://iducb73fy1uy::::res://main.gd<>uid://cxnk85usytett::::res://draggable_label.tscn<>uid://pe2sqtd7a8ry::::res://Screenshot 2025-11-10 184042.png<>uid://c6uaejspwdnnp::::res://drop_zone.tscn
+Screenshot 2025-11-10 184042.png::CompressedTexture2D::1062762538585701502::1762818053::1762818086::1::::<><><>0<>0<>d51f50ba4dd060dc61a943bf4647edb5<>res://.godot/imported/Screenshot 2025-11-10 184042.png-27c1bbbd4ffa0b51923a23382d3e4f8f.ctex::

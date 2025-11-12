@@ -1,0 +1,17 @@
+[node name="DraggableLabel" type="Node2D"]
+position = Vector2( 0, 0 )
+
+[node name="Panel" type="Panel" parent="."]
+
+
+[node name="Label" type="Label" parent="Panel"]
+
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_mask = 1
+collision_layer = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = RectangleShape2D {
+    size = Vector2( 100.0, 30.0 )
+}
